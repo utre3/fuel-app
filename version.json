@@ -1,0 +1,10 @@
+{
+  "version": "1.0.30",
+  "url": "bundles/1.0.30.zip",
+  "checksum": "770f2b3f2e9c8d0a0e1242935dbad257e6b55b2bdb9d940a9d465138549e507f",
+  "notes": "New app ID. Export a backup in the old app, then import it here.",
+  "nativeVersion": 6,
+  "apkUrl": "fuel.apk",
+  "date": "2026-12-03T17:54:19.715Z",
+  "sig": "haXYsMf3ocAw7OvepVlZWwPTD0zSBG4Y5dBu5OCzD5t13wE4zjLCa93g9cjk81cj3V61PAgbQ4Xd46ccVt2Fkw=="
+}
